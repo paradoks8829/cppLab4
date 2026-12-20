@@ -13,12 +13,16 @@
 
 ### Алгоритм решения
 
-Алгоритм решения задачи
+Создаём класс Time с полями hours_ и minutes_. Реализуем три конструктора: по умолчанию (00:00), с параметрами (с нормализацией значений) и копирования. Метод MinusMinutes вычитает заданное количество минут из времени, переводя всё в минуты, применяя остаток от деления на 1440 (минут в сутках) и корректируя отрицательный результат — так обеспечивается переход в предыдущие сутки. Вывод реализован через дружественный operator<< с форматированием 09:05 через setw(2) и setfill('0').
 
 ### Тестирование
 
-Скриншоты результата работы программы
-
+<img width="688" height="528" alt="image" src="https://github.com/user-attachments/assets/3c9fa389-1b31-415a-89e8-c058ab3f75ce" />
+<img width="656" height="524" alt="image" src="https://github.com/user-attachments/assets/33dce35d-ca85-421e-8f11-1bddafb5773a" />
+<img width="640" height="524" alt="image" src="https://github.com/user-attachments/assets/494a67a0-49dd-4ee1-a386-e2bc08435a37" />
+<img width="678" height="520" alt="image" src="https://github.com/user-attachments/assets/b10d7b2d-d457-4bd6-a461-ff2940653e28" />
+<img width="622" height="524" alt="image" src="https://github.com/user-attachments/assets/b3ccedd2-48f9-4f63-9c16-a98558e43e26" />
+<img width="800" height="830" alt="image" src="https://github.com/user-attachments/assets/6a88d6a8-0efb-4fc1-a79b-2c2b16fe890e" />
 
 # Задание 2
 
@@ -44,9 +48,15 @@ bool (явная) – результатом является true, если ч�
 
 ### Алгоритм решения
 
-Алгоритм решения задачи
+Добавляем к классу Time унарные операторы: - возвращает новый объект 00:00 (обнуление всего), префиксный -- обнуляет только минуты и возвращает ссылку на изменённый объект. Операторы приведения типа: неявный operator short int() возвращает количество часов, явный explicit operator bool() возвращает true, если время не равно 00:00. Дружественные операторы сравнения == и != проверяют равенство полей hours_ и minutes_ двух объектов.
 
 ### Тестирование
 
-Скриншоты результата работы программы
+<img width="620" height="596" alt="image" src="https://github.com/user-attachments/assets/da54f01d-be74-43b9-a756-9e1a4ee613cd" />
+<img width="584" height="596" alt="image" src="https://github.com/user-attachments/assets/8b234374-c664-4a61-9aed-b41a53077761" />
 
+# Интерфейс
+
+### Тестирование
+
+<img width="838" height="274" alt="image" src="https://github.com/user-attachments/assets/9f65e59f-1dc8-40c2-bb43-6cc19b9163a9" />
